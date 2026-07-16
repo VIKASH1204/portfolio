@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border-light dark:border-border-dark;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-body bg-bg-light dark:bg-bg-dark text-ink-light dark:text-ink-dark antialiased;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-accent/20;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4F46E5;
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  .section {
+    @apply max-w-6xl mx-auto px-6 sm:px-8 py-24 sm:py-28;
+  }
+
+  .section-eyebrow {
+    @apply font-mono text-xs tracking-widest uppercase text-accent mb-3;
+  }
+
+  .section-title {
+    @apply text-3xl sm:text-4xl font-semibold tracking-tight text-ink-light dark:text-ink-dark;
+  }
+
+  .section-subtitle {
+    @apply mt-4 text-base text-muted-light dark:text-muted-dark max-w-2xl;
+  }
+
+  .card {
+    @apply rounded-2xl border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark shadow-soft dark:shadow-soft-dark;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-accent-gradient text-white px-6 py-3 text-sm font-medium shadow-soft hover:opacity-90 active:scale-[0.98] transition;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-border-light dark:border-border-dark bg-surface-light dark:bg-surface-dark px-6 py-3 text-sm font-medium hover:border-accent/50 hover:text-accent active:scale-[0.98] transition;
+  }
+
+  .pill {
+    @apply font-mono text-[11px] tracking-wide uppercase px-2.5 py-1 rounded-full bg-accent-soft dark:bg-accent/10 text-accent-dark dark:text-accent;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(12px) saturate(160%);
+  }
+  .dark .glass {
+    background: rgba(19, 19, 22, 0.6);
+    backdrop-filter: blur(12px) saturate(160%);
+  }
+}

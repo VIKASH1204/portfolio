@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Vikash M — Full Stack Developer</title>
+    <meta name="title" content="Vikash M — Full Stack Developer" />
+    <meta
+      name="description"
+      content="Vikash M is a Full Stack Developer building scalable, modern, user-centric web applications using Java and the MERN Stack."
+    />
+    <meta name="author" content="Vikash M" />
+    <meta name="keywords" content="Vikash M, Full Stack Developer, MERN Stack, Java Developer, React Developer, Portfolio" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://vikashm.dev/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Vikash M — Full Stack Developer" />
+    <meta
+      property="og:description"
+      content="Building scalable, modern and user-centric web applications using Java and the MERN Stack."
+    />
+    <meta property="og:url" content="https://vikashm.dev/" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Vikash M — Full Stack Developer" />
+    <meta
+      name="twitter:description"
+      content="Building scalable, modern and user-centric web applications using Java and the MERN Stack."
+    />
+
+    <meta name="theme-color" content="#0A0A0B" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <script>
+      // Prevent theme flash: set class before paint
+      try {
+        const stored = localStorage.getItem('theme');
+        const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (stored ? stored === 'dark' : prefersDark) {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body class="bg-bg-light dark:bg-bg-dark">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
